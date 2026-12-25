@@ -1,0 +1,658 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>豆花传媒一区_短视频内容出品_品牌整合营销</title>
+<meta name="description" content="豆花传媒一区是专注短视频内容出品的创作机构，提供品牌短片、栏目策划、主播孵化与整合营销服务，以真实讲述与稳定产能服务长期合作品牌。">
+<meta name="keywords" content="豆花传媒一区,短视频内容出品,品牌整合营销,主播孵化,栏目策划">
+<meta property="og:title" content="豆花传媒一区_短视频内容出品_品牌整合营销">
+<meta property="og:description" content="豆花传媒一区专注短视频内容出品、栏目策划与品牌整合营销，提供从选题到交付的一体化内容服务。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.douhuamedia.example/">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-2:#0f4a3d;
+  --brand-soft:#e6f2ee;
+  --accent:#e07a3f;
+  --ink:#16211f;
+  --ink-2:#4a5a57;
+  --line:#d6e0dd;
+  --bg:#f4f7f6;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(16,45,38,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:1.08rem}
+p{margin:0 0 1em}
+.wrap{width:min(1120px,92%);margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,246,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;letter-spacing:.3px;color:var(--brand-2)}
+.logo .dot{width:26px;height:26px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+nav a{padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);font-size:.95rem;transition:background .2s,color .2s}
+nav a:hover,nav a:focus-visible{background:var(--brand-soft);color:var(--brand-2)}
+nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.burger{display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.4rem .65rem;font-size:1rem;color:var(--brand-2);cursor:pointer}
+
+/* hero */
+.hero{padding:3.2rem 0 2.4rem}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+.badge{display:inline-block;background:var(--brand-soft);color:var(--brand-2);font-size:.82rem;padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;border:1px solid #cfe3dc}
+.hero h1{font-size:clamp(1.85rem,4.6vw,2.9rem);letter-spacing:-.5px}
+.hero h1 span{color:var(--brand)}
+.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--ink-2);max-width:38em}
+.btns{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid transparent;
+  padding:.7rem 1.3rem;border-radius:999px;font-weight:600;font-size:.95rem;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .2s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,92,.28)}
+.btn-primary:hover{transform:translateY(-2px);background:var(--brand-2)}
+.btn-ghost{background:var(--card);color:var(--brand-2);border-color:var(--line)}
+.btn-ghost:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.hero-visual{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:var(--card)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat small{color:var(--ink-2);font-size:.85rem}
+
+/* sections */
+section{padding:3rem 0}
+.sec-head{max-width:52em;margin-bottom:1.8rem}
+.sec-head p{color:var(--ink-2)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfd8d0}
+.card .num{font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:1px}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:0}
+
+/* work / filter */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink-2);padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;font-family:inherit;transition:.2s}
+.chip:hover{border-color:var(--brand);color:var(--brand-2)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.works{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.work{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .2s,box-shadow .2s}
+.work:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.work figure{margin:0;aspect-ratio:16/9;overflow:hidden;background:#e8efed}
+.work img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.work:hover img{transform:scale(1.05)}
+.work .body{padding:1rem 1.1rem 1.2rem}
+.work .tag{font-size:.76rem;color:var(--brand);background:var(--brand-soft);border-radius:6px;padding:.12rem .5rem;display:inline-block;margin-bottom:.5rem}
+.work h3{margin-bottom:.4rem}
+.work p{font-size:.9rem;color:var(--ink-2);margin-bottom:.8rem}
+.work-actions{display:flex;gap:.5rem;align-items:center;font-size:.84rem}
+.mini{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .75rem;cursor:pointer;font-family:inherit;color:var(--ink-2);display:inline-flex;gap:.3rem;align-items:center;transition:.2s}
+.mini:hover{border-color:var(--brand);color:var(--brand-2)}
+.mini.liked{background:var(--brand-soft);color:var(--brand-2);border-color:#bfd8d0}
+.mini.saved{background:#fdf0e7;color:#a9511c;border-color:#f0cdb4}
+
+/* process */
+.process{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.2rem;counter-reset:step}
+.step{background:var(--card);border-left:4px solid var(--brand);border-radius:10px;padding:1.1rem 1.2rem;border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.step h3{font-size:1rem;margin-bottom:.3rem}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* team */
+.team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.person{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center}
+.person img{width:84px;height:84px;border-radius:50%;object-fit:cover;margin:0 auto .7rem}
+.person b{display:block}
+.person span{font-size:.85rem;color:var(--brand)}
+.person p{font-size:.88rem;color:var(--ink-2);margin:.5rem 0 0}
+
+/* faq */
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;padding:.85rem 1.1rem}
+.faq summary{cursor:pointer;font-weight:600;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;color:var(--brand);font-size:1.1rem;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq p{margin:.7rem 0 0;color:var(--ink-2);font-size:.93rem}
+
+/* contact */
+.contact{background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#eef7f4;border-radius:20px;padding:2.4rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.contact h2{color:#fff}
+.contact p{color:#d5e9e3}
+.contact .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)}
+.contact .btn-ghost:hover{background:rgba(255,255,255,.2)}
+form.search{display:flex;gap:.5rem;margin-top:1rem}
+form.search input{flex:1;padding:.65rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.12);color:#fff;font-family:inherit}
+form.search input::placeholder{color:#cfe4dd}
+form.search input:focus{outline:2px solid #fff;outline-offset:1px}
+form.search button{background:#fff;color:var(--brand-2);border:none;border-radius:999px;padding:.65rem 1.2rem;font-weight:700;cursor:pointer;font-family:inherit}
+
+/* footer */
+footer.site{background:#0e1f1b;color:#a9bfb8;padding:2.4rem 0 1.4rem;margin-top:2rem}
+footer .f-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#fff;font-size:1rem}
+footer a{color:#a9bfb8;font-size:.92rem}
+footer a:hover{color:#fff}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.copyline{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* floating */
+.top-btn{position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--brand-2);font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{transform:translateY(-3px)}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--brand-2);color:#fff;padding:.6rem 1.15rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:70}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-visual{order:-1}
+  .contact{grid-template-columns:1fr}
+  footer .f-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  nav{position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+  nav.open{display:block}
+  nav ul{flex-direction:column;padding:.6rem .9rem;gap:.2rem}
+  nav a{display:block;padding:.6rem .7rem}
+  .stats{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+  .contact{padding:1.6rem}
+  footer .f-grid{grid-template-columns:1fr}
+  .hero{padding:2rem 0 1.6rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"豆花传媒一区",
+  "url":"https://www.douhuamedia.example/",
+  "description":"豆花传媒一区是专注短视频内容出品的创作机构，提供品牌短片、栏目策划、主播孵化与整合营销服务。",
+  "foundingDate":"2016-05-18",
+  "areaServed":"中国",
+  "knowsAbout":["短视频内容出品","品牌整合营销","栏目策划","主播孵化"],
+  "sameAs":["https://www.douhuamedia.example/about"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="豆花传媒一区首页">
+      <span class="dot" aria-hidden="true"></span>豆花传媒一区
+    </a>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#services">内容服务</a></li>
+        <li><a href="#works">代表作品</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#team">团队</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <button class="burger" id="burger" aria-controls="mainNav" aria-expanded="false">☰ 菜单</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">短视频内容出品 · 栏目策划 · 品牌整合营销</span>
+        <h1 id="heroTitle">豆花传媒一区，让每一次<span>画面</span>都为品牌说话</h1>
+        <p class="lead">豆花传媒一区成立于二〇一六年，是一家以短视频内容出品为核心的创作机构。我们相信好的内容来自真实的选题与稳定的执行：从人物采访、品牌短片到系列栏目，我们围绕品牌的长线表达搭建内容体系，帮助合作方在持续的传播中获得可被记住的形象。</p>
+        <div class="btns">
+          <a class="btn btn-primary" href="#works">查看代表作品</a>
+          <a class="btn btn-ghost" href="#contact-panel">预约内容咨询</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>1200+</b><small>累计出品短片与栏目集</small></div>
+          <div class="stat"><b>9 年</b><small>持续稳定的内容产能</small></div>
+          <div class="stat"><b>36 小时</b><small>常规短片平均交付周期</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1000&q=70" alt="豆花传媒一区摄制组在室内布光并拍摄品牌访谈内容" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="aboutTitle">关于豆花传媒一区</h2>
+        <p>我们把内容生产拆成可复用的流程：选题评估、脚本打磨、场景设计、拍摄执行、后期交付与数据复盘。每一个环节都有明确的责任人，这让豆花传媒一区既能承接高密度更新，也能为品牌保留足够的表达空间。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="num">01 内容理念</span>
+          <h3>真实优先</h3>
+          <p>我们倾向于记录真实的场景与真实的人，而不是堆砌口号。品牌的价值往往藏在细节里，豆花传媒一区的工作是把这些细节转译成观众愿意看完的镜头。</p>
+        </article>
+        <article class="card">
+          <span class="num">02 制作能力</span>
+          <h3>一体化团队</h3>
+          <p>导演、编导、摄影、剪辑、声音与美术在同一项目组内协作，减少跨团队沟通损耗，让内容方向从策划阶段就能落到画面与节奏上。</p>
+        </article>
+        <article class="card">
+          <span class="num">03 合作方式</span>
+          <h3>年度内容托管</h3>
+          <p>面向需要长期输出的品牌，我们提供季度栏目规划与月度内容排期，稳定交付的同时保留热点响应空间，避免内容节奏忽高忽低。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="servicesTitle">内容服务与能力板块</h2>
+        <p>豆花传媒一区的服务围绕「可传播、可复用、可沉淀」三个标准展开，覆盖品牌短片、系列栏目、主播孵化以及整合营销内容支持。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>品牌短片出品</h3>
+          <p>包括品牌形象片、产品卖点片、创始人故事与工厂实拍。我们通常先做一轮访谈与现场勘查，再确定分镜节奏，让画面服务于核心信息的传达。</p>
+        </article>
+        <article class="card">
+          <h3>系列栏目策划</h3>
+          <p>为品牌的长期内容设计固定栏目，设定选题库与视觉规范。栏目化能让观众形成记忆点，也让豆花传媒一区的排期与预算更加可控。</p>
+        </article>
+        <article class="card">
+          <h3>主播与原生素人孵化</h3>
+          <p>从表达训练、镜头感到选品节奏，为品牌培养可持续出镜的出镜人。我们更看重长期稳定的更新能力，而非一次性的流量表现。</p>
+        </article>
+        <article class="card">
+          <h3>整合营销内容支持</h3>
+          <p>围绕活动节点、新品发布与地域门店，提供从脚本到投放素材的全套内容包，保证不同平台看到的是同一套品牌语言。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="worksTitle">代表作品</h2>
+        <p>以下为豆花传媒一区近一年内的部分项目，可按内容类型筛选查看。每个项目都附有简单的制作说明，方便你判断我们的风格是否匹配。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="作品类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="brand" aria-pressed="false">品牌短片</button>
+        <button class="chip" data-filter="column" aria-pressed="false">系列栏目</button>
+        <button class="chip" data-filter="live" aria-pressed="false">活动纪实</button>
+      </div>
+
+      <div class="works" id="workList">
+        <article class="work" data-type="brand">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=70" alt="豆花传媒一区拍摄团队为家居品牌拍摄产品短片的现场" loading="lazy">
+          </figure>
+          <div class="body">
+            <span class="tag">品牌短片</span>
+            <h3>《一室之序》家居品牌形象片</h3>
+            <p>以三个家庭的日常动线为线索，用自然光与手持镜头呈现产品的使用状态，成片时长两分四十秒。</p>
+            <div class="work-actions">
+              <button class="mini like" type="button" aria-pressed="false">♡ 喜欢 <span>128</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-type="column">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=70" alt="豆花传媒一区系列栏目在城市街头录制人物访谈" loading="lazy">
+          </figure>
+          <div class="body">
+            <span class="tag">系列栏目</span>
+            <h3>《街角一刻》城市人物栏目</h3>
+            <p>每期十五分钟，记录普通从业者的一天。已完成十六集，栏目视觉规范由豆花传媒一区统一维护。</p>
+            <div class="work-actions">
+              <button class="mini like" type="button" aria-pressed="false">♡ 喜欢 <span>203</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-type="live">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=70" alt="豆花传媒一区为品牌发布会拍摄活动纪实短视频" loading="lazy">
+          </figure>
+          <div class="body">
+            <span class="tag">活动纪实</span>
+            <h3>春季新品发布会纪实短片</h3>
+            <p>六机位同步记录，活动结束九小时内交付首版短视频，用于当晚的社交媒体分发。</p>
+            <div class="work-actions">
+              <button class="mini like" type="button" aria-pressed="false">♡ 喜欢 <span>96</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-type="brand">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="豆花传媒一区在工作室为手作品牌拍摄产品细节镜头" loading="lazy">
+          </figure>
+          <div class="body">
+            <span class="tag">品牌短片</span>
+            <h3>《掌心工坊》手作产线短片</h3>
+            <p>聚焦制作工序中的手部动作与材料质感，用微距镜头呈现工艺细节，配合匠人访谈剪辑。</p>
+            <div class="work-actions">
+              <button class="mini like" type="button" aria-pressed="false">♡ 喜欢 <span>154</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-type="column">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=800&q=70" alt="豆花传媒一区主播孵化项目学员在镜头前进行表达训练" loading="lazy">
+          </figure>
+          <div class="body">
+            <span class="tag">系列栏目</span>
+            <h3>《镜头前》出镜人训练栏目</h3>
+            <p>纪录品牌出镜人从紧张到自如的全过程，同时作为内部培训素材，帮助团队形成稳定的表达方式。</p>
+            <div class="work-actions">
+              <button class="mini like" type="button" aria-pressed="false">♡ 喜欢 <span>77</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-type="live">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="豆花传媒一区团队在会议室进行内容复盘讨论" loading="lazy">
+          </figure>
+          <div class="body">
+            <span class="tag">活动纪实</span>
+            <h3>年度内容复盘开放日</h3>
+            <p>邀请合作品牌共同回顾全年内容数据，现场拆解三条爆款脚本的结构，并给出下一年的选题建议。</p>
+            <div class="work-actions">
+              <button class="mini like" type="button" aria-pressed="false">♡ 喜欢 <span>61</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="processTitle">从选题到交付的四步流程</h2>
+        <p>豆花传媒一区用相对固定的流程减少沟通成本，让品牌方在任何阶段都能清楚知道进度与产出。</p>
+      </div>
+      <div class="process">
+        <div class="step">
+          <h3>第一步 · 需求访谈</h3>
+          <p>了解品牌阶段目标、受众画像与已有内容资产，判断适合做形象片、连载栏目还是活动纪实。</p>
+        </div>
+        <div class="step">
+          <h3>第二步 · 选题与脚本</h3>
+          <p>提供三到五份选题方向与分镜脚本，明确每一条内容的传播目的，确认后再进入拍摄准备。</p>
+        </div>
+        <div class="step">
+          <h3>第三步 · 现场执行</h3>
+          <p>勘景、布光、机位设计与场记同步进行，现场保留即兴调整空间，避免画面僵硬。</p>
+        </div>
+        <div class="step">
+          <h3>第四步 · 后期与复盘</h3>
+          <p>含字幕、调色、声音处理与多版本导出，交付后补充数据回看，为下一轮内容提供依据。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="team" aria-labelledby="teamTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="teamTitle">核心成员</h2>
+        <p>豆花传媒一区采用项目制协作，以下为核心成员，他们在不同类型的项目里承担导演、策划与执行职责。</p>
+      </div>
+      <div class="team-grid">
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=70" alt="豆花传媒一区内容总监沈明川的工作形象照" loading="lazy">
+          <b>沈明川</b><span>内容总监</span>
+          <p>负责栏目方向与审美把关，擅长把品牌信息拆成可拍摄的具体场景。</p>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=70" alt="豆花传媒一区导演顾宁在拍摄现场的形象照" loading="lazy">
+          <b>顾宁</b><span>导演</span>
+          <p>主要拍摄人物访谈与纪实类内容，习惯用自然光完成大部分叙事镜头。</p>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=70" alt="豆花传媒一区后期负责人程亦安的肖像" loading="lazy">
+          <b>程亦安</b><span>后期负责人</span>
+          <p>负责剪辑节奏与调色风格统一，保证系列栏目在不同集数之间保持视觉一致。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="" aria-labelledby="faqTitle">
+    <div class="wrap faq">
+      <div class="sec-head">
+        <h2 id="faqTitle">常见问题</h2>
+        <p>以下是合作方最常问到的问题，如果没有覆盖你的情况，可以通过页面底部的方式联系我们。</p>
+      </div>
+      <details open>
+        <summary>豆花传媒一区适合什么样的项目？</summary>
+        <p>既有明确的传播目标、又愿意在内容上做长期投入的品牌。我们更擅长需要连续更新的栏目与需要真实质感的短片，一次性大型广告片的制作则不在主要服务范围内。</p>
+      </details>
+      <details>
+        <summary>一条短片从确认到交付需要多久？</summary>
+        <p>常规品牌短片平均约三十六小时完成粗剪交付，含修改的完整周期在一周左右。栏目类内容按照月度排期滚动执行，单集周期可以压缩到三天。</p>
+      </details>
+      <details>
+        <summary>是否提供出镜人培训与现场指导？</summary>
+        <p>提供。豆花传媒一区会在拍摄前进行一次表达与镜头感训练，现场由导演做轻量引导，尽量减少反复重拍带来的疲劳感。</p>
+      </details>
+      <details>
+        <summary>合作的预算区间大概是多少？</summary>
+        <p>项目差异较大，通常按内容数量、拍摄天数与后期复杂程度测算。建议先说明希望产出的内容条数与使用平台，我们会给出结构化的报价方案。</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="contact-panel" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="contact">
+        <div>
+          <h2 id="contactTitle">聊聊你的内容计划</h2>
+          <p>把你的品牌阶段、想要的画面风格和计划上线的时间告诉我们，豆花传媒一区会在两个工作日内回复一份初步的内容建议。</p>
+          <div class="btns">
+            <button class="btn btn-ghost" id="copyBtn" type="button">复制合作邮箱</button>
+            <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+            <button class="btn btn-ghost" id="topBtn2" type="button">回到顶部</button>
+          </div>
+        </div>
+        <div>
+          <form class="search" id="searchForm" role="search">
+            <label for="sf" class="sr">搜索内容服务关键词</label>
+            <input id="sf" type="search" placeholder="输入关键词，如：栏目 短片">
+            <button type="submit">搜索</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <h3>豆花传媒一区</h3>
+        <p>短视频内容出品与品牌整合营销机构，围绕真实的选题与稳定的执行，为品牌搭建可持续的内容体系。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#services">内容服务</a></li>
+          <li><a href="#works">代表作品</a></li>
+          <li><a href="#process">制作流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与合作</h3>
+        <ul>
+          <li><a href="mailto:hello@douhuamedia.example">hello@douhuamedia.example</a></li>
+          <li>内容咨询：工作日 10:00 — 19:00</li>
+          <li>项目提报：提前七个工作日预约</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyline">
+      <span>© 2026 豆花传媒一区 · 短视频内容出品与品牌整合营销</span>
+      <span>页面更新时间：2026年12月24日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 导航当前项高亮
+  var links = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function markCurrent(){
+    var y = window.scrollY + 140, idx = 0;
+    sections.forEach(function(s,i){ if(s && s.offsetTop <= y) idx = i; });
+    links.forEach(function(a,i){ a.setAttribute('aria-current', i === idx ? 'true' : 'false'); });
+  }
+  window.addEventListener('scroll', markCurrent, {passive:true});
+  markCurrent();
+
+  // 作品筛选
+  var chips = document.querySelectorAll('.chip');
+  var works = document.querySelectorAll('.work');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      works.forEach(function(w){
+        w.style.display = (f === 'all' || w.getAttribute('data-type') === f) ? '' : 'none';
+      });
+    });
+  });
+
+  // 点赞 / 收藏
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('span');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var v = parseInt(num.textContent, 10);
+      num.textContent = liked ? v + 1 : v - 1;
+      btn.firstChild.textContent = liked ? '♥ 已喜欢 ' : '♡ 喜欢 ';
+    });
+  });
+  document.querySelectorAll('.mini.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast'), timer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 复制邮箱
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var mail = 'hello@douhuamedia.example';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(mail).then(function(){ showToast('已复制：' + mail); })
+      .catch(function(){ showToast('复制失败，请手动选择邮箱'); });
+    } else {
+      showToast('当前浏览器不支持自动复制，邮箱：' + mail);
+    }
+  });
+
+  // 分享
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'豆花传媒一区', url: location.href}).catch(function(){});
+    } else {
+      showToast('已生成分享链接：' + location.href);
+    }
+  });
+
+  // 搜索提示
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = document.getElementById('sf').value.trim();
+    if(!v){ showToast('请输入关键词后再搜索'); return; }
+    showToast('正在为你检索「' + v + '」相关内容');
+  });
+
+  // 回到顶部
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+  document.getElementById('topBtn2').addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+})();
+</script>
+</body>
+</html>
